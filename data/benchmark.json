@@ -1,0 +1,310 @@
+[
+  {
+    "id": "B01",
+    "recipient": "manager",
+    "text": "了解です。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B02",
+    "recipient": "colleague",
+    "text": "了解です。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B03",
+    "recipient": "client",
+    "text": "ごめんなさい。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B04",
+    "recipient": "partner",
+    "text": "ちょっと待って。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B05",
+    "recipient": "subordinate",
+    "text": "ありがとう。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B06",
+    "recipient": "manager",
+    "text": "資料を確認した。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B07",
+    "recipient": "colleague",
+    "text": "来週の予定だ。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B08",
+    "recipient": "client",
+    "text": "先生がおっしゃられました。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B09",
+    "recipient": "partner",
+    "text": "資料をご覧になられました。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B10",
+    "recipient": "manager",
+    "text": "私がいらっしゃいます。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B11",
+    "recipient": "client",
+    "text": "私が御社に行きます。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B12",
+    "recipient": "client",
+    "text": "お客様が参ります。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B13",
+    "recipient": "manager",
+    "text": "部長が言いました。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B14",
+    "recipient": "partner",
+    "text": "先方の担当者が来ました。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B15",
+    "recipient": "manager",
+    "text": "ご苦労様です。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B16",
+    "recipient": "subordinate",
+    "text": "ご苦労様です。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B17",
+    "recipient": "client",
+    "text": "お世話様です。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B18",
+    "recipient": "client",
+    "text": "いつもお世話になっております。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B19",
+    "recipient": "manager",
+    "text": "資料をご確認ください。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B20",
+    "recipient": "partner",
+    "text": "明日、御社に伺います。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B21",
+    "recipient": "client",
+    "text": "資料を拝見しました。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B22",
+    "recipient": "manager",
+    "text": "先生がおっしゃいました。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B23",
+    "recipient": "client",
+    "text": "お伺いします。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B24",
+    "recipient": "client",
+    "text": "お召し上がりになります。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B25",
+    "recipient": "colleague",
+    "text": "資料を送りました。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B26",
+    "recipient": "subordinate",
+    "text": "ありがとうございます。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B27",
+    "recipient": "partner",
+    "text": "お見えになります。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B28",
+    "recipient": "client",
+    "text": "よろしくお願いいたします。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B29",
+    "recipient": "manager",
+    "text": "承知しました。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B30",
+    "recipient": "manager",
+    "text": "資料を確認しました。問題ない。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B31",
+    "recipient": "client",
+    "text": "明日行くよ。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B32",
+    "recipient": "client",
+    "text": "早く返事して。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B33",
+    "recipient": "manager",
+    "text": "先生が拝見しました。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B34",
+    "recipient": "client",
+    "text": "申し訳ございません。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B35",
+    "recipient": "manager",
+    "text": "見出し：必要だ。という表現の例です。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B36",
+    "recipient": "colleague",
+    "text": "資料を送ったら連絡します。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B37",
+    "recipient": "manager",
+    "text": "難しいですが、対応します。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B38",
+    "recipient": "client",
+    "text": "弊社の担当者が説明いたします。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B39",
+    "recipient": "partner",
+    "text": "ご確認いただけますと幸いです。",
+    "expected_flag": false,
+    "mode": "snippet"
+  },
+  {
+    "id": "B40",
+    "recipient": "client",
+    "text": "資料を見てね。",
+    "expected_flag": true,
+    "mode": "snippet"
+  },
+  {
+    "id": "B41",
+    "recipient": "client",
+    "text": "お疲れ様です。\n資料を送った。",
+    "expected_flag": true,
+    "mode": "email"
+  },
+  {
+    "id": "B42",
+    "recipient": "manager",
+    "text": "お疲れ様です。\n確認しました。\nよろしくお願いします。",
+    "expected_flag": false,
+    "mode": "email"
+  },
+  {
+    "id": "B43",
+    "recipient": "partner",
+    "text": "いつもお世話になっております。\n資料を添付いたします。\nよろしくお願いいたします。",
+    "expected_flag": false,
+    "mode": "email"
+  },
+  {
+    "id": "B44",
+    "recipient": "client",
+    "text": "資料を添付いたします。",
+    "expected_flag": true,
+    "mode": "email"
+  }
+]

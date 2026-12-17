@@ -1,0 +1,44 @@
+[
+  {
+    "recipient": "manager",
+    "title_en": "Manager update",
+    "title_ja": "上司への報告",
+    "text": "お疲れ様です。\n資料を確認した。\n部長が言いました。\nよろしくね。",
+    "mode": "email"
+  },
+  {
+    "recipient": "client",
+    "title_en": "Client apology",
+    "title_ja": "顧客への謝罪",
+    "text": "お疲れ様です。\nごめんなさい。\n私が御社に行きます。\nよろしくです。",
+    "mode": "email"
+  },
+  {
+    "recipient": "partner",
+    "title_en": "External meeting",
+    "title_ja": "取引先との会議",
+    "text": "いつもお世話になっております。\nお客様が参ります。\n先方の担当者が言いました。\nよろしくお願いいたします。",
+    "mode": "email"
+  },
+  {
+    "recipient": "colleague",
+    "title_en": "Colleague update",
+    "title_ja": "同僚への連絡",
+    "text": "お疲れ様です。\n資料を送りました。\nご確認ください。\nよろしくお願いします。",
+    "mode": "email"
+  },
+  {
+    "recipient": "subordinate",
+    "title_en": "Team request",
+    "title_ja": "部下への依頼",
+    "text": "お疲れ様です。\n資料を見てね。\nありがとう。",
+    "mode": "snippet"
+  },
+  {
+    "recipient": "manager",
+    "title_en": "Double honorifics",
+    "title_ja": "二重敬語",
+    "text": "先生がおっしゃられました。\n資料をお読みになられました。",
+    "mode": "snippet"
+  }
+]
