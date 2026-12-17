@@ -1,0 +1,32 @@
+{
+  "manager": {
+    "en": "Manager",
+    "ja": "上司",
+    "description_en": "Internal superior; use polite language and appropriate honorifics.",
+    "description_ja": "社内の目上の相手。丁寧語と適切な尊敬語。"
+  },
+  "client": {
+    "en": "Client",
+    "ja": "顧客",
+    "description_en": "External customer; formal language and in-group/out-group awareness.",
+    "description_ja": "社外の顧客。内外関係と改まった表現。"
+  },
+  "colleague": {
+    "en": "Colleague",
+    "ja": "同僚",
+    "description_en": "Internal peer; polite neutral business language.",
+    "description_ja": "社内の同僚。丁寧で自然な表現。"
+  },
+  "subordinate": {
+    "en": "Subordinate",
+    "ja": "部下",
+    "description_en": "Internal junior; respectful, neutral business language.",
+    "description_ja": "社内の部下。相手を尊重した表現。"
+  },
+  "partner": {
+    "en": "External business partner",
+    "ja": "取引先",
+    "description_en": "External partner; formal and context-sensitive wording.",
+    "description_ja": "社外の取引先。文脈に応じた改まった表現。"
+  }
+}

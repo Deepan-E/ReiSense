@@ -1,0 +1,670 @@
+[
+  {
+    "id": "C01",
+    "category": "casual",
+    "pattern": "了解です(?=[。！？!?\\n]|$)",
+    "replacement": "承知しました",
+    "explanation_en": "A more deferential acknowledgment is suitable in this context.",
+    "explanation_ja": "目上・社外の相手には「承知しました」がより丁寧です。",
+    "points": 7,
+    "recipients": [
+      "manager",
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C02",
+    "category": "casual",
+    "pattern": "了解[！!]?(?=[。\\n]|$)",
+    "replacement": "承知しました",
+    "explanation_en": "Use a polite acknowledgment rather than a clipped reply.",
+    "explanation_ja": "短い返事より丁寧な表現にしましょう。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C03",
+    "category": "casual",
+    "pattern": "ごめんなさい",
+    "replacement": "申し訳ございません",
+    "explanation_en": "Use a formal apology in higher-formality correspondence.",
+    "explanation_ja": "改まった謝罪には「申し訳ございません」が適しています。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C04",
+    "category": "casual",
+    "pattern": "ちょっと待って(?=[。！？!?\\n]|$)",
+    "replacement": "少々お待ちください",
+    "explanation_en": "Use a courteous request to wait.",
+    "explanation_ja": "「少々お待ちください」と丁寧に依頼します。",
+    "points": 10,
+    "recipients": [
+      "manager",
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C05",
+    "category": "casual",
+    "pattern": "ありがとう(?=[。！？!?\\n]|$)",
+    "replacement": "ありがとうございます",
+    "explanation_en": "Use a polite expression of gratitude in business writing.",
+    "explanation_ja": "感謝の言葉を丁寧にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C06",
+    "category": "casual",
+    "pattern": "よろしくね(?=[。！？!?\\n]|$)",
+    "replacement": "よろしくお願いいたします",
+    "explanation_en": "Use a professional closing.",
+    "explanation_ja": "ビジネスメールに適した結びの表現です。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C07",
+    "category": "casual",
+    "pattern": "オッケー(?=[。！？!?\\n]|$)",
+    "replacement": "承知しました",
+    "explanation_en": "Use a professional acknowledgment.",
+    "explanation_ja": "業務上の返事を丁寧にします。",
+    "points": 7,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C08",
+    "category": "casual",
+    "pattern": "どうも(?=[。！？!?\\n]|$)",
+    "replacement": "ありがとうございます",
+    "explanation_en": "Use explicit thanks when this phrase is intended as thanks; review the meaning.",
+    "explanation_ja": "感謝の意味であれば明確な表現にします。",
+    "points": 4,
+    "recipients": [
+      "manager",
+      "client",
+      "partner"
+    ],
+    "review": true
+  },
+  {
+    "id": "C09",
+    "category": "casual",
+    "pattern": "見てね(?=[。！？!?\\n]|$)",
+    "replacement": "ご確認ください",
+    "explanation_en": "Use a polite request for review.",
+    "explanation_ja": "確認を丁寧に依頼します。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "C10",
+    "category": "casual",
+    "pattern": "教えてね(?=[。！？!?\\n]|$)",
+    "replacement": "教えていただけますか",
+    "explanation_en": "Use a courteous request.",
+    "explanation_ja": "丁寧に教えてもらうよう依頼します。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T01",
+    "category": "teineigo",
+    "pattern": "問題ない(?=[。！？!?\\n]|$)",
+    "replacement": "問題ありません",
+    "explanation_en": "Use a polite sentence ending.",
+    "explanation_ja": "文末を丁寧な表現にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T02",
+    "category": "teineigo",
+    "pattern": "必要だ(?=[。！？!?\\n]|$)",
+    "replacement": "必要です",
+    "explanation_en": "Use the desu form in business correspondence.",
+    "explanation_ja": "「です」調にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T03",
+    "category": "teineigo",
+    "pattern": "確認した(?=[。！？!?\\n]|$)",
+    "replacement": "確認しました",
+    "explanation_en": "Use the polite past tense.",
+    "explanation_ja": "丁寧な過去形にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T04",
+    "category": "teineigo",
+    "pattern": "送った(?=[。！？!?\\n]|$)",
+    "replacement": "送りました",
+    "explanation_en": "Use the polite past tense.",
+    "explanation_ja": "丁寧な過去形にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T05",
+    "category": "teineigo",
+    "pattern": "難しい(?=[。！？!?\\n]|$)",
+    "replacement": "難しいです",
+    "explanation_en": "Use a polite sentence ending.",
+    "explanation_ja": "丁寧な文末にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T06",
+    "category": "teineigo",
+    "pattern": "できない(?=[。！？!?\\n]|$)",
+    "replacement": "できません",
+    "explanation_en": "Use the polite negative form.",
+    "explanation_ja": "丁寧な否定形にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "T07",
+    "category": "teineigo",
+    "pattern": "予定だ(?=[。！？!?\\n]|$)",
+    "replacement": "予定です",
+    "explanation_en": "Use a polite sentence ending.",
+    "explanation_ja": "文末を「です」調にします。",
+    "points": 6,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "D01",
+    "category": "double_keigo",
+    "pattern": "おっしゃられました",
+    "replacement": "おっしゃいました",
+    "explanation_en": "Avoid stacking honorific forms on the same verb.",
+    "explanation_ja": "一つの動詞に尊敬表現を重ねないようにします。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "D02",
+    "category": "double_keigo",
+    "pattern": "おっしゃられる",
+    "replacement": "おっしゃる",
+    "explanation_en": "Use a single honorific form.",
+    "explanation_ja": "尊敬語の重複を避けます。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "D03",
+    "category": "double_keigo",
+    "pattern": "ご覧になられました",
+    "replacement": "ご覧になりました",
+    "explanation_en": "The expression already contains an honorific form.",
+    "explanation_ja": "「ご覧になる」はすでに尊敬語です。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "D04",
+    "category": "double_keigo",
+    "pattern": "お読みになられました",
+    "replacement": "お読みになりました",
+    "explanation_en": "Avoid adding another honorific ending.",
+    "explanation_ja": "尊敬語にさらに尊敬の助動詞を加えないようにします。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "D05",
+    "category": "double_keigo",
+    "pattern": "お読みになられる",
+    "replacement": "お読みになる",
+    "explanation_en": "Use a single honorific construction.",
+    "explanation_ja": "尊敬表現の重複を避けます。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "D06",
+    "category": "double_keigo",
+    "pattern": "ご覧になられる",
+    "replacement": "ご覧になる",
+    "explanation_en": "Use the established single honorific form.",
+    "explanation_ja": "「ご覧になる」を使います。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "S01",
+    "category": "sonkeigo",
+    "pattern": "(部長|社長|先生|お客様)が言いました",
+    "replacement": "\\1がおっしゃいました",
+    "explanation_en": "When referring respectfully to this person who said, use an honorific verb; check whether they belong to your own company.",
+    "explanation_ja": "相手側・目上の人物の行為に尊敬語を使います。内外関係も確認してください。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "colleague",
+      "subordinate"
+    ],
+    "review": true
+  },
+  {
+    "id": "S02",
+    "category": "sonkeigo",
+    "pattern": "(部長|社長|先生|お客様)が来ました",
+    "replacement": "\\1がいらっしゃいました",
+    "explanation_en": "When referring respectfully to this person who came, use an honorific verb; check whether they belong to your own company.",
+    "explanation_ja": "相手側・目上の人物の行為に尊敬語を使います。内外関係も確認してください。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "colleague",
+      "subordinate"
+    ],
+    "review": true
+  },
+  {
+    "id": "S03",
+    "category": "sonkeigo",
+    "pattern": "(部長|社長|先生|お客様)が見ました",
+    "replacement": "\\1がご覧になりました",
+    "explanation_en": "When referring respectfully to this person who looked, use an honorific verb; check whether they belong to your own company.",
+    "explanation_ja": "相手側・目上の人物の行為に尊敬語を使います。内外関係も確認してください。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "colleague",
+      "subordinate"
+    ],
+    "review": true
+  },
+  {
+    "id": "S04",
+    "category": "sonkeigo",
+    "pattern": "(部長|社長|先生|お客様)が食べました",
+    "replacement": "\\1が召し上がりました",
+    "explanation_en": "When referring respectfully to this person who ate, use an honorific verb; check whether they belong to your own company.",
+    "explanation_ja": "相手側・目上の人物の行為に尊敬語を使います。内外関係も確認してください。",
+    "points": 8,
+    "recipients": [
+      "manager",
+      "colleague",
+      "subordinate"
+    ],
+    "review": true
+  },
+  {
+    "id": "S05",
+    "category": "sonkeigo",
+    "pattern": "(お客様|先方の担当者)が言いました",
+    "replacement": "\\1がおっしゃいました",
+    "explanation_en": "Use sonkeigo for the external person’s action.",
+    "explanation_ja": "相手側の行為には尊敬語を使います。",
+    "points": 8,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "S06",
+    "category": "sonkeigo",
+    "pattern": "(お客様|先方の担当者)が来ました",
+    "replacement": "\\1がいらっしゃいました",
+    "explanation_en": "Use sonkeigo for the external person’s action.",
+    "explanation_ja": "相手側の行為には尊敬語を使います。",
+    "points": 8,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "H01",
+    "category": "kenjougo",
+    "pattern": "私がいらっしゃいます",
+    "replacement": "私が参ります",
+    "explanation_en": "Do not honor your own action; use a humble/polite form.",
+    "explanation_ja": "自分の行為には尊敬語ではなく謙譲語を使います。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "H02",
+    "category": "kenjougo",
+    "pattern": "私がおっしゃいました",
+    "replacement": "私が申し上げました",
+    "explanation_en": "Do not elevate your own speech; check the recipient of the action.",
+    "explanation_ja": "自分の発言に尊敬語を使わないようにします。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "H03",
+    "category": "kenjougo",
+    "pattern": "私がご覧になりました",
+    "replacement": "私が拝見しました",
+    "explanation_en": "Use a humble form for viewing something connected to the respected party; confirm context.",
+    "explanation_ja": "自分が相手側の物を見る場合は「拝見する」が適します。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": true
+  },
+  {
+    "id": "H04",
+    "category": "kenjougo",
+    "pattern": "私が御社に行きます",
+    "replacement": "私が御社に伺います",
+    "explanation_en": "Use a humble verb when visiting the recipient’s company.",
+    "explanation_ja": "相手の会社を訪問する場合は「伺う」が適します。",
+    "points": 8,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "H05",
+    "category": "kenjougo",
+    "pattern": "弊社の部長がいらっしゃいます",
+    "replacement": "弊社の部長が参ります",
+    "explanation_en": "Avoid elevating an in-group manager when writing to an external party; confirm the intended direction.",
+    "explanation_ja": "社外の相手には自社の上司を高めない表現にします。",
+    "points": 10,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": true
+  },
+  {
+    "id": "H06",
+    "category": "kenjougo",
+    "pattern": "お客様が参ります",
+    "replacement": "お客様がいらっしゃいます",
+    "explanation_en": "Avoid using a humble verb for the customer’s action.",
+    "explanation_ja": "お客様の行為に謙譲語を使わないようにします。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "H07",
+    "category": "kenjougo",
+    "pattern": "お客様が申しました",
+    "replacement": "お客様がおっしゃいました",
+    "explanation_en": "Use an honorific rather than humble speech verb for the customer.",
+    "explanation_ja": "お客様の発言には尊敬語を使います。",
+    "points": 12,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "G01",
+    "category": "greeting",
+    "pattern": "ご苦労様です",
+    "replacement": "お疲れ様です",
+    "explanation_en": "For an internal superior, a neutral internal greeting is more appropriate.",
+    "explanation_ja": "上司への挨拶は「お疲れ様です」が一般的です。",
+    "points": 8,
+    "recipients": [
+      "manager"
+    ],
+    "review": false
+  },
+  {
+    "id": "G02",
+    "category": "greeting",
+    "pattern": "^(?:お疲れ様です|お疲れさまです)",
+    "replacement": "お世話になっております",
+    "explanation_en": "For established external correspondence, consider an external greeting; first-contact emails may differ.",
+    "explanation_ja": "継続的な社外連絡では一般的な挨拶を検討します。初回連絡は別の表現もあります。",
+    "points": 5,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": true
+  },
+  {
+    "id": "G03",
+    "category": "greeting",
+    "pattern": "ご苦労様です",
+    "replacement": "お世話になっております",
+    "explanation_en": "Review the greeting when writing to external contacts.",
+    "explanation_ja": "社外の相手に適した挨拶を検討します。",
+    "points": 8,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": true
+  },
+  {
+    "id": "G04",
+    "category": "closing",
+    "pattern": "よろしくです(?=[。！？!?\\n]|$)",
+    "replacement": "よろしくお願いいたします",
+    "explanation_en": "Use a professional closing.",
+    "explanation_ja": "丁寧な結びの表現にします。",
+    "points": 7,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "G05",
+    "category": "greeting",
+    "pattern": "お世話様です",
+    "replacement": "お世話になっております",
+    "explanation_en": "Use a conventional greeting for established external correspondence.",
+    "explanation_ja": "継続的な社外連絡に適した挨拶です。",
+    "points": 6,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": false
+  },
+  {
+    "id": "G06",
+    "category": "greeting",
+    "pattern": "御中[ \\u3000]*様",
+    "replacement": "御中",
+    "explanation_en": "Use either organization-addressing 御中 or person-addressing 様, depending on the addressee.",
+    "explanation_ja": "組織宛の「御中」と個人宛の「様」を使い分けます。",
+    "points": 8,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "review": true
+  }
+]
