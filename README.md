@@ -41,6 +41,23 @@ macOS / Linux: use `python3 -m venv .venv` and `.venv/bin/python` in place of th
 4. Load **Double honorifics** and run analysis; switch the interface to Japanese.
 5. Run the benchmark and expand its case table. Discuss both misses and false flags.
 
+## Application Screenshots
+
+### Recipient-Aware Keigo Analysis
+
+The checker identifies inappropriate expressions, highlights
+detected issues, and provides context-aware corrections
+with English explanations.
+
+![Keigo Analysis](docs/screenshots/analysis.png)
+
+### Detection Evaluation
+
+The detection engine achieved 90.9% message-level accuracy
+across 44 synthetic benchmark cases.
+
+![Detection Evaluation](docs/screenshots/evaluation.png)
+
 ## Architecture
 
 ```mermaid
