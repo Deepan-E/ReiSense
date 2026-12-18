@@ -1,26 +1,287 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keigo | Business Japanese Checker</title>
-<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
-<script defer src="{{ url_for('static',filename='app.js') }}"></script>
-</head>
-<body>
-<header class="top"><div class="brand"><span class="logo">敬</span><div><strong>KEIGO</strong><small>BUSINESS JAPANESE CHECKER</small></div></div><div class="top-right"><span class="pill" data-t="local">Local · rule-based</span><button id="language" type="button" class="secondary" aria-label="Switch language">日本語</button></div></header>
-<main>
-<section class="hero"><p class="eyebrow" data-t="eyebrow">BUSINESS COMMUNICATION / 01</p><h1 data-t="headline">Write with the right respect.</h1><p data-t="intro">Review Japanese business messages for recipient-aware politeness, honorifics and professional phrasing.</p><div class="meta"><span>{{ rule_count }} <span data-t="rules">rules</span></span><span data-t="five">5 recipient contexts</span><span data-t="private">No text stored</span></div></section>
-<div class="workspace">
-<section class="panel"><div class="section-head"><span class="num">01</span><h2 data-t="compose">Compose & review</h2></div>
-<label for="recipient" data-t="recipient">Recipient</label><select id="recipient"></select><p id="profile" class="hint"></p>
-<label for="mode" data-t="mode">Review mode</label><select id="mode"><option value="email" data-t="email">Full email</option><option value="snippet" data-t="snippet">Sentence / excerpt</option></select>
-<label for="sample" data-t="sample">Load a sample</label><select id="sample"><option value="" data-t="choose">Choose a sample…</option></select>
-<div class="labelrow"><label for="message" data-t="message">Japanese message</label><span id="count">0 / 10000</span></div><textarea id="message" maxlength="10000" rows="12" placeholder="お疲れ様です。…" lang="ja"></textarea>
-<div class="actions"><button id="analyze" class="primary" data-t="analyze">Analyze message</button><button id="clear" class="secondary" data-t="clear">Clear</button></div><p id="status" role="status" class="hint"></p></section>
-<section class="panel results"><div class="section-head"><span class="num">02</span><h2 data-t="results">Review findings</h2></div><div id="empty" class="empty"><span>敬語</span><p data-t="empty">Your analysis will appear here.</p></div><div id="output" hidden>
-<div class="scoreline"><div><p class="eyebrow" data-t="score">HEURISTIC SCORE</p><strong id="score" class="score">—</strong><small>/ 100</small></div><div class="scorestats"><strong id="issue-count">0</strong> <span data-t="matches">matched issues</span><br><strong id="review-count">0</strong> <span data-t="reviews">review notes</span></div></div><progress id="score-bar" value="0" max="100"></progress><p class="hint" data-t="scorehint">A rule-based indicator, not a certified language assessment.</p>
-<h3 data-t="highlight">Highlighted original</h3><div id="highlight" class="textview" lang="ja"></div><h3 data-t="findings">Findings & suggestions</h3><div id="findings"></div>
-<div class="labelrow"><h3 data-t="preview">Suggested revision</h3><button class="secondary small" id="copy" data-t="copy">Copy</button></div><p class="hint" data-t="reviewhint">Only direct corrections are applied. Context-dependent suggestions and missing greetings must be reviewed manually.</p><div id="corrected" class="textview" lang="ja"></div></div></section></div>
-<section class="panel evaluation"><div class="section-head"><span class="num">03</span><h2 data-t="evaluation">Detection evaluation</h2></div><p class="hint" data-t="evalhint">Run the bundled synthetic benchmark. It measures message-level flagging, not fluency or correction accuracy.</p><button id="evaluate" class="secondary" data-t="run">Run benchmark</button><p id="evalstatus" role="status" class="hint"></p><div id="eval-output" hidden><div id="metrics" class="metrics"></div><details><summary data-t="cases">View test cases</summary><div class="tablewrap"><table><thead><tr><th data-t="case">Case</th><th data-t="expected">Expected flag</th><th data-t="actual">Actual flag</th><th data-t="outcome">Outcome</th></tr></thead><tbody id="cases"></tbody></table></div></details></div></section>
-<footer><p data-t="limit">Learning aid only. Japanese honorifics depend on speaker, subject, relationship and context. Review suggestions before sending.</p><a href="https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/" data-t="reference">Agency for Cultural Affairs · Keigo reference</a></footer>
-</main></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ReiSense | Business Japanese Checker</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static',filename='style.css') }}"
+    />
+    <script defer src="{{ url_for('static',filename='app.js') }}"></script>
+    <link rel="icon" href="/static/rei.svg" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="logo">礼</span>
+        <div>
+          <strong>ReiSense</strong><small>BUSINESS JAPANESE CHECKER</small>
+        </div>
+      </div>
+      <div class="top-right">
+        <span class="pill" data-t="local">Local · rule-based</span
+        ><button
+          id="language"
+          type="button"
+          class="secondary"
+          aria-label="Switch language"
+        >
+          日本語
+        </button>
+      </div>
+    </header>
+    <main>
+      <nav>
+        <button data-page="dashboard" data-t="dashboard"></button
+        ><button data-page="checker" data-t="checker"></button
+        ><button data-page="drafts" data-t="drafts"></button
+        ><button data-page="study" data-t="study"></button
+        ><button data-page="library" data-t="library"></button
+        ><button data-page="evaluation" data-t="evaluation"></button>
+      </nav>
+      <div class="page" id="checker">
+        <section class="hero">
+          <p class="eyebrow" data-t="eyebrow">REISENSE</p>
+          <h1 data-t="headline">Business Japanese checker</h1>
+          <p data-t="intro">
+            Review Japanese business messages for recipient-aware politeness,
+            honorifics and professional phrasing.
+          </p>
+          <div class="meta">
+            <span>{{ rule_count }} <span data-t="rules">rules</span></span
+            ><span data-t="five">5 recipient contexts</span
+            ><span data-t="private">No text stored</span>
+          </div>
+        </section>
+        <div class="workspace">
+          <section class="panel">
+            <div class="section-head">
+              <span class="num">01</span>
+              <h2 data-t="compose">Compose & review</h2>
+            </div>
+            <label for="recipient" data-t="recipient">Recipient</label
+            ><select id="recipient"></select>
+            <p id="profile" class="hint"></p>
+            <label for="mode" data-t="mode">Review mode</label
+            ><select id="mode">
+              <option value="email" data-t="email">Full email</option>
+              <option value="snippet" data-t="snippet">
+                Sentence / excerpt
+              </option>
+            </select>
+            <details open>
+              <summary><span data-t="context"></span></summary>
+              <div class="fields">
+                <label
+                  ><span data-t="org"></span
+                  ><select id="org">
+                    <option value="internal" data-t="internal"></option>
+                    <option
+                      value="external"
+                      data-t="external"
+                    ></option></select></label
+                ><label
+                  ><span data-t="relationship"></span
+                  ><select id="relationship">
+                    <option value="established" data-t="established"></option>
+                    <option value="first" data-t="first"></option>
+                    <option
+                      value="reply"
+                      data-t="reply"
+                    ></option></select></label
+                ><label
+                  ><span data-t="purpose"></span
+                  ><select id="purpose">
+                    <option value="general" data-t="general"></option>
+                    <option value="request" data-t="request"></option>
+                    <option value="apology" data-t="apology"></option>
+                    <option value="meeting" data-t="meeting"></option>
+                    <option value="report" data-t="report"></option>
+                    <option
+                      value="follow"
+                      data-t="follow"
+                    ></option></select></label
+                ><label
+                  ><span data-t="formality"></span
+                  ><select id="formality">
+                    <option value="standard" data-t="standard"></option>
+                    <option value="formal" data-t="formal"></option>
+                    <option value="high" data-t="high"></option></select
+                ></label>
+              </div>
+            </details>
+            <label for="sample" data-t="sample">Load a sample</label
+            ><select id="sample">
+              <option value="" data-t="choose">Choose a sample…</option>
+            </select>
+            <div class="labelrow">
+              <label for="message" data-t="message">Japanese message</label
+              ><span id="count">0 / 10000</span>
+            </div>
+            <textarea
+              id="message"
+              maxlength="10000"
+              rows="7"
+              placeholder="お疲れ様です。…"
+              lang="ja"
+            ></textarea>
+            <label
+              ><input type="checkbox" id="live" checked />
+              <span data-t="live"></span
+            ></label>
+            <div class="actions">
+              <button id="analyze" class="primary" data-t="analyze">
+                Analyze message</button
+              ><button id="clear" class="secondary" data-t="clear">
+                Clear
+              </button>
+            </div>
+            <p id="status" role="status" class="hint"></p>
+          </section>
+          <section class="panel results">
+            <div class="section-head">
+              <span class="num">02</span>
+              <h2 data-t="results">Review findings</h2>
+            </div>
+            <div id="empty" class="empty">
+              <span>敬語</span>
+              <p data-t="empty">Your analysis will appear here.</p>
+            </div>
+            <div id="output" hidden>
+              <div class="scoreline">
+                <div>
+                  <p class="eyebrow" data-t="score">HEURISTIC SCORE</p>
+                  <strong id="score" class="score">—</strong
+                  ><small>/ 100</small>
+                </div>
+                <div class="scorestats">
+                  <strong id="issue-count">0</strong>
+                  <span data-t="matches">matched issues</span><br /><strong
+                    id="review-count"
+                    >0</strong
+                  >
+                  <span data-t="reviews">review notes</span>
+                </div>
+              </div>
+              <progress id="score-bar" value="0" max="100"></progress>
+              <p class="hint" data-t="scorehint">
+                A rule-based indicator, not a certified language assessment.
+              </p>
+              <details>
+                <summary id="coverage"></summary>
+                <div id="parts"></div>
+              </details>
+              <h3 data-t="highlight">Highlighted original</h3>
+              <div id="highlight" class="textview" lang="ja"></div>
+              <h3 data-t="findings">Findings & suggestions</h3>
+              <div class="actions">
+                <button id="all" data-t="all"></button
+                ><button id="undo" data-t="undo"></button>
+              </div>
+              <div id="findings"></div>
+              <div class="labelrow">
+                <h3 data-t="preview">Suggested revision</h3>
+                <button class="secondary small" id="copy" data-t="copy">
+                  Copy
+                </button>
+              </div>
+              <p class="hint" data-t="reviewhint">
+                Only direct corrections are applied. Context-dependent
+                suggestions and missing greetings must be reviewed manually.
+              </p>
+              <div id="corrected" class="textview" lang="ja"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <section class="page panel" id="dashboard" hidden>
+        <h1>ReiSense</h1>
+        <p data-t="intro"></p>
+        <div id="overview" class="metrics"></div>
+        <button class="primary" data-page="checker" data-t="checker"></button>
+      </section>
+      <section class="page panel" id="drafts" hidden>
+        <h2 data-t="drafts"></h2>
+        <div class="fields">
+          <label
+            ><span data-t="template"></span
+            ><select id="kind"></select></label
+          ><label
+            ><span data-t="address"></span
+            ><input id="to" value="田中様" /></label
+          ><label
+            ><span data-t="sender"></span
+            ><input id="from" value="山田" /></label
+          ><label
+            ><span data-t="detail"></span
+            ><input id="detail" value="来週の月曜日"
+          /></label>
+        </div>
+        <p class="hint" data-t="draftHint"></p>
+        <pre class="textview" id="draft"></pre>
+        <button class="primary" id="use" data-t="use"></button>
+      </section>
+      <section class="page panel" id="study" hidden>
+        <h2 data-t="study"></h2>
+        <div id="quiz"></div>
+        <div id="verbs" class="cards"></div>
+      </section>
+      <section class="page panel" id="library" hidden>
+        <h2 data-t="library"></h2>
+        <label
+          ><span data-t="search"></span><input type="search" id="query"
+        /></label>
+        <div id="rulesList"></div>
+      </section>
+      <section id="evaluation" class="page panel evaluation" hidden>
+        <div class="section-head">
+          <span class="num">03</span>
+          <h2 data-t="evaluation">Detection evaluation</h2>
+        </div>
+        <p class="hint" data-t="evalhint">
+          Run the bundled synthetic benchmark. It measures message-level
+          flagging, not fluency or correction accuracy.
+        </p>
+        <select id="dataset">
+          <option value="benchmark" data-t="original"></option>
+          <option value="challenge" data-t="challenge"></option>
+          <option value="pairs" data-t="pairs"></option></select
+        ><button id="evaluate" class="secondary" data-t="run">
+          Run benchmark
+        </button>
+        <p id="evalstatus" role="status" class="hint"></p>
+        <div id="eval-output" hidden>
+          <div id="metrics" class="metrics"></div>
+          <details>
+            <summary data-t="cases">View test cases</summary>
+            <div class="tablewrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-t="case">Case</th>
+                    <th data-t="expected">Expected flag</th>
+                    <th data-t="actual">Actual flag</th>
+                    <th data-t="outcome">Outcome</th>
+                  </tr>
+                </thead>
+                <tbody id="cases"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </section>
+      <footer>
+        <p data-t="limit">
+          Learning aid only. Japanese honorifics depend on speaker, subject,
+          relationship and context. Review suggestions before sending.
+        </p>
+        <a
+          href="https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/"
+          data-t="reference"
+          >Agency for Cultural Affairs · Keigo reference</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>

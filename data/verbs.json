@@ -1,0 +1,82 @@
+[
+  {
+    "word": "見る",
+    "reading": "みる",
+    "meaning": "see",
+    "polite": "見ました",
+    "honor": "ご覧になりました",
+    "humble": "拝見しました"
+  },
+  {
+    "word": "言う",
+    "reading": "いう",
+    "meaning": "say",
+    "polite": "言いました",
+    "honor": "おっしゃいました",
+    "humble": "申し上げました"
+  },
+  {
+    "word": "来る",
+    "reading": "くる",
+    "meaning": "come",
+    "polite": "来ました",
+    "honor": "いらっしゃいました",
+    "humble": "参りました"
+  },
+  {
+    "word": "行く",
+    "reading": "いく",
+    "meaning": "go",
+    "polite": "行きました",
+    "honor": "いらっしゃいました",
+    "humble": "参りました"
+  },
+  {
+    "word": "食べる",
+    "reading": "たべる",
+    "meaning": "eat",
+    "polite": "食べました",
+    "honor": "召し上がりました",
+    "humble": "いただきました"
+  },
+  {
+    "word": "飲む",
+    "reading": "のむ",
+    "meaning": "drink",
+    "polite": "飲みました",
+    "honor": "召し上がりました",
+    "humble": "いただきました"
+  },
+  {
+    "word": "する",
+    "reading": "する",
+    "meaning": "do",
+    "polite": "しました",
+    "honor": "なさいました",
+    "humble": "いたしました"
+  },
+  {
+    "word": "会う",
+    "reading": "あう",
+    "meaning": "meet",
+    "polite": "会いました",
+    "honor": "お会いになりました",
+    "humble": "お目にかかりました"
+  },
+  {
+    "word": "読む",
+    "reading": "よむ",
+    "meaning": "read",
+    "polite": "読みました",
+    "honor": "お読みになりました",
+    "humble": "読みました"
+  },
+  {
+    "word": "帰る",
+    "reading": "かえる",
+    "meaning": "return",
+    "polite": "帰りました",
+    "honor": "お帰りになりました",
+    "humble": "帰りました"
+  }
+]

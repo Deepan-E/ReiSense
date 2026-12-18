@@ -1,27 +1,16 @@
-# Keigo & Business Japanese Checker
+# 礼 ReiSense
 
-A local, rule-based web application for reviewing Japanese business messages according to the recipient and identifying potentially inappropriate politeness, honorifics and email conventions.
+**A bilingual checker for Japanese business emails**
 
-**Python · Flask · HTML5 · CSS3 · JavaScript · JSON**
+A reply like 了解です。 may be fine between colleagues. When writing to a manager, ReiSense suggests 承知しました。 and explains why. Change the recipient to see how the recommendation changes.
 
-## Why this project?
+ReiSense runs locally with Python, Flask, JavaScript and JSON. Its 186 pattern rules cover five recipient profiles. The interface and explanations are available in English and Japanese.
 
-Japanese business communication requires more than grammatically correct sentences. The relationship between speaker, subject and recipient can change which expressions are appropriate. This project makes common, supported problems visible and explains suggested alternatives in English or Japanese.
+![Client apology with a 66-point score, highlighted expressions and a greeting suggestion](docs/screenshots/v2-analysis.png)
 
-## Features
+## Run locally
 
-- 42 pattern rules plus mixed-register and email-structure checks.
-- Five recipient profiles: manager, client, colleague, subordinate, external business partner.
-- Casual phrasing, teineigo, sonkeigo, kenjougo, double honorifics, greeting and closing review.
-- Bilingual interface and explanations; original-text highlighting, score and correction preview.
-- Context-dependent findings are marked for manual review instead of being automatically rewritten.
-- Six built-in examples, full-email and excerpt modes, copyable revisions.
-- Message-level detection benchmark, with accuracy, precision, recall and individual outcomes.
-- No database, API key, cloud service, AI model, or email storage required. Runs locally.
-
-## Run locally (Windows PowerShell)
-
-Requires Python 3.10+ and Git (for publishing). An internet connection is needed once to install Flask from PyPI.
+Use Python 3.10 or later. In Windows PowerShell, run these commands from the repository root.
 
 ```powershell
 python -m venv .venv
@@ -29,89 +18,58 @@ python -m venv .venv
 .\.venv\Scripts\python.exe app.py
 ```
 
-Open **http://127.0.0.1:5000**. Stop the server with Ctrl+C. These commands do not require changing PowerShell's script execution policy.
+Open [ReiSense](http://127.0.0.1:5000). Stop the server with Ctrl+C. On macOS or Linux, create the environment with `python3 -m venv .venv` and use `.venv/bin/python` for the remaining commands.
 
-macOS / Linux: use `python3 -m venv .venv` and `.venv/bin/python` in place of the Windows virtual-environment executable.
+## Try a review
 
-## Demonstration
+1. In **Checker**, choose **Client apology**. Leave the default relationship set to **Established**.
+2. Expand the recognized segments summary to see how the checker scores honorifics, tone, context, structure and vocabulary.
+3. Change the relationship to **First contact**. Compare the suggested greeting.
+4. Accept one correction and undo it. Ignore another to remove it from the preview. Ignoring leaves the source score unchanged.
 
-1. Choose **Manager update** from the samples. Analyze the message.
-2. Compare the highlights, score, findings, and revised text. A subject-dependent honorific suggestion is not automatically applied.
-3. Set mode to **Sentence / excerpt**, type `了解です。`, and compare Manager vs Colleague. The manager profile recommends a more formal acknowledgment; the colleague profile does not flag it.
-4. Load **Double honorifics** and run analysis; switch the interface to Japanese.
-5. Run the benchmark and expand its case table. Discuss both misses and false flags.
+The editor checks text after a 450 ms pause. The browser sends the message to the local Flask process. No account, cloud service, model or message database is required.
 
-## Application Screenshots
+## Draft and practice
 
-### Recipient-Aware Keigo Analysis
+**Templates** offers ten starting points for common messages. Fill in the names and details, then transfer the draft to the checker.
 
-The checker identifies inappropriate expressions, highlights
-detected issues, and provides context-aware corrections
-with English explanations.
+![Meeting request template and generated Japanese email](docs/screenshots/v2-drafts.png)
 
-![Keigo Analysis](docs/screenshots/analysis.png)
+**Learn Keigo** includes ten verbs, kana readings, polite and respectful forms, example sentences and a quiz. Use the **Rule library** to look up a specific finding by ID or phrase.
 
-### Detection Evaluation
+![Japanese honorific quiz and verb reference cards](docs/screenshots/v2-study.png)
 
-The detection engine achieved 90.9% message-level accuracy
-across 44 synthetic benchmark cases.
-
-![Detection Evaluation](docs/screenshots/evaluation.png)
-
-## Architecture
+## How analysis works
 
 ```mermaid
 flowchart LR
-    A[Browser / HTML CSS JS] -->|JSON request| B[Flask API]
+    A[Message and context] --> B[Flask API]
     B --> C[Python rule engine]
-    D[JSON profiles and rules] --> C
-    C --> E[Match spans and deduplicate]
-    E --> F[Advisories, score, suggested revision]
-    F --> B
-    B -->|JSON response| A
-    G[Synthetic benchmark JSON] --> H[Evaluation module]
-    H --> C
-    H --> B
+    D[JSON rules and profiles] --> C
+    C --> E[Resolve overlapping matches]
+    E --> F[Score and explain findings]
+    F --> G[Review and revise]
+    G --> A
 ```
 
-| File | Responsibility |
-| --- | --- |
-| `app.py` | Web routes, JSON endpoints and request validation |
-| `keigo/engine.py` | Profile-aware matching, span overlap handling, email and register checks, score and correction |
-| `keigo/evaluation.py` | Message-level benchmark metrics |
-| `data/rules.json` | Editable pattern dictionary, replacements, explanations and penalties |
-| `data/profiles.json` | Recipient labels and context descriptions |
-| `data/samples.json` | Six demo messages |
-| `data/benchmark.json` | 44 synthetic labeled cases |
-| `templates/index.html` | Web interface structure |
-| `static/style.css` / `static/app.js` | Responsive styling, localization, API calls and safe result rendering |
-| `tests/` | Engine and Flask endpoint tests |
-| `docs/` | Rule references, methodology, verification and publishing steps |
+A score of 100 means the active rules found no deductions. The cue count measures segments containing recognized expressions. Neither guarantees that the message is appropriate. Omitted subjects, quotations and relationships between companies can change the intended meaning.
 
-## Tests and benchmark
+## Tests and evaluation
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-The included engine tests ran successfully during packaging: **16 passed**. The five Flask endpoint tests were skipped in the packaging environment because Flask could not be installed there. Run the full suite after installing the dependency; browser checks also remain to be performed locally.
+All 313 automated tests passed on the packaged V2 build, including 288 generated rule checks. In **Detection evaluation**, each example is classified according to whether the checker raised any finding.
 
-Bundled synthetic message-level evaluation (44 cases):
+| Synthetic dataset | Correct classifications | Accuracy |
+|---|---:|---:|
+| Original development examples | 43/44 | 97.7% |
+| Additional challenge examples | 11/16 | 68.8% |
+| Rule-derived regression pairs | 288/288 | 100% |
 
-| Metric | Result |
-| --- | ---: |
-| Accuracy | 90.9% |
-| Precision | 95.0% |
-| Recall | 86.4% |
-| Correctly detected flawed messages | 19 |
-| Correctly cleared valid messages | 21 |
-| Missed flawed messages | 3 |
-| False flags | 1 |
+The challenge set produced four misses and one false flag. The generated pairs test the patterns they were derived from. These datasets do not measure revision quality or establish accuracy on real business correspondence.
 
-These are reproducible results on a small, developer-authored demonstration set, not independent validation on real business email. Expected labels assume ordinary business contexts. The dataset and rules were authored together, and results must not be generalized to real-world accuracy.
+![Challenge results showing four missed issues and one false flag](docs/screenshots/v2-evaluation.png)
 
-## Limitations and responsible use
-
-The checker uses regular expressions, not morphological or semantic analysis. It cannot reliably infer omitted subjects, relationships, quotation boundaries, conjugations beyond its patterns, or company-specific etiquette. A score of 100 only means no supported flags were found. Review-only suggestions are not applied automatically. Conventional greeting checks are heuristics and do not imply every email needs a greeting or closing. Review every revision before sending.
-
-See [rule methodology and sources](docs/RULES.md), [verification checklist](docs/VERIFICATION.md), and [GitHub publishing steps](docs/GITHUB.md).
+[Rule methodology](docs/RULES.md) · [Verification guide](docs/VERIFICATION.md)

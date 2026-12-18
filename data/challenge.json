@@ -1,0 +1,114 @@
+[
+  {
+    "id": "X1",
+    "text": "明日また電話するね。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X2",
+    "text": "お客様がおっしゃられました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X3",
+    "text": "社長が拝見したよ。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X4",
+    "text": "見積書を送る。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X5",
+    "text": "すぐ返信してね。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X6",
+    "text": "今週中に回答する。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X7",
+    "text": "申請書を提出した。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X8",
+    "text": "私がおっしゃいました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "X9",
+    "text": "お返事をお待ちしております。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X10",
+    "text": "「確認した。」と記録されています。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X11",
+    "text": "書類をお送りします。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X12",
+    "text": "来月お目にかかります。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X13",
+    "text": "部長は資料をご覧になりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X14",
+    "text": "ご連絡くださり、ありがとうございます。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X15",
+    "text": "明日お伺いいたします。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "X16",
+    "text": "念のため確認した上で回答します。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  }
+]

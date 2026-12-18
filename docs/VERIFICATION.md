@@ -1,39 +1,12 @@
-# Verification checklist
+# Acceptance checks
 
-## Packaging checks
+Run the unittest command in README. The 313 tests include 288 generated rule cases, 21 original or updated tests and four additional checks. The original test requiring misses was replaced with a simulated empty detector to verify missed-case accounting.
 
-- 16 engine unit tests passed.
-- 5 Flask endpoint tests skipped because Flask was not installed and the packaging runtime could not download it.
-- JavaScript syntax check passed (`node --check static/app.js`).
-- Benchmark evaluation executed on 44 labeled examples.
-- No live Flask browser verification was possible in the packaging environment.
+For optional README images, capture during these checks using sample data only. Exclude tabs, system panels and real correspondence.
 
-## Local acceptance
+1. Select Client apology in the checker with default established external context. Expect 66 points, including deductions for absent subject, address and signature. Capture the checker from its heading through the input, score, highlighted source and visible suggestions as docs/screenshots/analysis.png.
+2. Try accept, ignore, undo and copy. Compare the first-contact greeting. Toggle Japanese and confirm the selected recipient remains.
+3. Run Challenge in Evaluation. Capture from Evaluation heading to the first few expanded results with all metrics as docs/screenshots/evaluation.png.
+4. Test template transfer, quiz feedback, rule search and narrow-screen navigation.
 
-Install dependencies and execute the full test suite using the README commands. Confirm no tests are skipped. Start Flask, visit http://127.0.0.1:5000 and verify:
-
-- [ ] Manager update sample shows three matched issues and a mixed-register advisory. The subject-dependent correction is not applied automatically.
-- [ ] Client apology sample displays external greeting review and direct suggestions.
-- [ ] Manager vs colleague changes treatment of 了解です。 in excerpt mode.
-- [ ] Double honorific sample shows two matches with corrections.
-- [ ] English/Japanese switch translates labels and findings, and preserves entered text.
-- [ ] Copy button copies the suggested revision (allow clipboard access if prompted).
-- [ ] Editing text clears stale results; blank input shows feedback.
-- [ ] Benchmark displays 44 cases and 90.9% accuracy; inspect failed cases.
-- [ ] Narrow the browser window to check the responsive layout.
-
-## Screenshots for the README
-
-Capture during the relevant acceptance check, not by rerunning the test solely for a screenshot. Use built-in sample data, not real business email.
-
-1. During the Manager update analysis: capture the application area with recipient, sample message, score, original highlights and visible findings. Exclude unrelated tabs, personal information and terminal windows. Save as `docs/screenshots/analysis.png`.
-2. During benchmark evaluation: capture the evaluation panel with all metrics and expanded case table (first few rows sufficient). Save as `docs/screenshots/evaluation.png`.
-
-After capturing, add these links to README under a Screenshots heading:
-
-```markdown
-![Recipient-aware message analysis](docs/screenshots/analysis.png)
-![Detection evaluation](docs/screenshots/evaluation.png)
-```
-
-Do not claim the application passed local acceptance until the checks are complete.
+No screenshot files are required for the app to work.

@@ -40,5 +40,103 @@
     "title_ja": "二重敬語",
     "text": "先生がおっしゃられました。\n資料をお読みになられました。",
     "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 1 · 先生が拝見しました。",
+    "title_ja": "練習 1 · 先生が拝見しました。",
+    "text": "先生が拝見しました。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 2 · 先方の社長が行きました。",
+    "title_ja": "練習 2 · 先方の社長が行きました。",
+    "text": "先方の社長が行きました。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 3 · お客様がいたしました。",
+    "title_ja": "練習 3 · お客様がいたしました。",
+    "text": "お客様がいたしました。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 4 · 私がお帰りになりました。",
+    "title_ja": "練習 4 · 私がお帰りになりました。",
+    "text": "私がお帰りになりました。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 5 · 明日読む。",
+    "title_ja": "練習 5 · 明日読む。",
+    "text": "明日読む。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 6 · 明日待つ。",
+    "title_ja": "練習 6 · 明日待つ。",
+    "text": "明日待つ。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 7 · 明日進める。",
+    "title_ja": "練習 7 · 明日進める。",
+    "text": "明日進める。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 8 · 明日決める。",
+    "title_ja": "練習 8 · 明日決める。",
+    "text": "明日決める。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 9 · 本日返信した。",
+    "title_ja": "練習 9 · 本日返信した。",
+    "text": "本日返信した。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 10 · 本日対応した。",
+    "title_ja": "練習 10 · 本日対応した。",
+    "text": "本日対応した。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 11 · 本日変更した。",
+    "title_ja": "練習 11 · 本日変更した。",
+    "text": "本日変更した。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 12 · 本日準備した。",
+    "title_ja": "練習 12 · 本日準備した。",
+    "text": "本日準備した。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 13 · 本日依頼した。",
+    "title_ja": "練習 13 · 本日依頼した。",
+    "text": "本日依頼した。",
+    "recipient": "manager",
+    "mode": "snippet"
+  },
+  {
+    "title_en": "Practice 14 · 本日手配した。",
+    "title_ja": "練習 14 · 本日手配した。",
+    "text": "本日手配した。",
+    "recipient": "manager",
+    "mode": "snippet"
   }
 ]
