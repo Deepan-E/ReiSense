@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "R43a",
+    "text": "先生が拝見しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R43b",
+    "text": "先生がご覧になりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R44a",
+    "text": "弊社の社長がご覧になりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R44b",
+    "text": "弊社の社長が拝見しました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R45a",
+    "text": "お客様が拝見しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R45b",
+    "text": "お客様がご覧になりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R46a",
+    "text": "先生が申し上げました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R46b",
+    "text": "先生がおっしゃいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R47a",
+    "text": "弊社の社長がおっしゃいました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R47b",
+    "text": "弊社の社長が申し上げました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R48a",
+    "text": "お客様が申し上げました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R48b",
+    "text": "お客様がおっしゃいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R49a",
+    "text": "私がいらっしゃいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R49b",
+    "text": "私が参りました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R50a",
+    "text": "先生が参りました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R50b",
+    "text": "先生がいらっしゃいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R51a",
+    "text": "弊社の社長がいらっしゃいました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R51b",
+    "text": "弊社の社長が参りました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R52a",
+    "text": "お客様が参りました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R52b",
+    "text": "お客様がいらっしゃいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R53a",
+    "text": "先方の社長が行きました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R53b",
+    "text": "先方の社長がいらっしゃいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R54a",
+    "text": "私が召し上がりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R54b",
+    "text": "私がいただきました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R55a",
+    "text": "先生がいただきました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R55b",
+    "text": "先生が召し上がりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R56a",
+    "text": "弊社の社長が召し上がりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R56b",
+    "text": "弊社の社長がいただきました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R57a",
+    "text": "お客様がいただきました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R57b",
+    "text": "お客様が召し上がりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R58a",
+    "text": "先方の社長が飲みました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R58b",
+    "text": "先方の社長が召し上がりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R59a",
+    "text": "私がなさいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R59b",
+    "text": "私がいたしました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R60a",
+    "text": "先生がいたしました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R60b",
+    "text": "先生がなさいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R61a",
+    "text": "先方の社長がしました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R61b",
+    "text": "先方の社長がなさいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R62a",
+    "text": "弊社の社長がなさいました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R62b",
+    "text": "弊社の社長がいたしました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R63a",
+    "text": "お客様がいたしました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R63b",
+    "text": "お客様がなさいました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R64a",
+    "text": "私がお会いになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R64b",
+    "text": "私がお目にかかりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R65a",
+    "text": "先生がお目にかかりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R65b",
+    "text": "先生がお会いになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R66a",
+    "text": "先方の社長が会いました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R66b",
+    "text": "先方の社長がお会いになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R67a",
+    "text": "弊社の社長がお会いになりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R67b",
+    "text": "弊社の社長がお目にかかりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R68a",
+    "text": "お客様がお目にかかりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R68b",
+    "text": "お客様がお会いになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R69a",
+    "text": "私がお読みになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R69b",
+    "text": "私が読みました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R70a",
+    "text": "先方の社長が読みました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R70b",
+    "text": "先方の社長がお読みになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R71a",
+    "text": "弊社の社長がお読みになりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R71b",
+    "text": "弊社の社長が読みました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R72a",
+    "text": "お客様が読みました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R72b",
+    "text": "お客様がお読みになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R73a",
+    "text": "私がお帰りになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R73b",
+    "text": "私が帰りました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R74a",
+    "text": "先方の社長が帰りました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R74b",
+    "text": "先方の社長がお帰りになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R75a",
+    "text": "弊社の社長がお帰りになりました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R75b",
+    "text": "弊社の社長が帰りました。",
+    "recipient": "client",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R76a",
+    "text": "お客様が帰りました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R76b",
+    "text": "お客様がお帰りになりました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R77a",
+    "text": "明日行く。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R77b",
+    "text": "明日行きます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R78a",
+    "text": "明日行くよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R78b",
+    "text": "明日行きます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R79a",
+    "text": "明日来る。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R79b",
+    "text": "明日来ます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R80a",
+    "text": "明日来るよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R80b",
+    "text": "明日来ます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R81a",
+    "text": "明日見る。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R81b",
+    "text": "明日見ます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R82a",
+    "text": "明日見るよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R82b",
+    "text": "明日見ます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R83a",
+    "text": "明日読む。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R83b",
+    "text": "明日読みます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R84a",
+    "text": "明日読むよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R84b",
+    "text": "明日読みます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R85a",
+    "text": "明日書く。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R85b",
+    "text": "明日書きます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R86a",
+    "text": "明日書くよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R86b",
+    "text": "明日書きます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R87a",
+    "text": "明日送る。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R87b",
+    "text": "明日送ります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R88a",
+    "text": "明日送るよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R88b",
+    "text": "明日送ります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R89a",
+    "text": "明日受け取る。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R89b",
+    "text": "明日受け取ります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R90a",
+    "text": "明日受け取るよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R90b",
+    "text": "明日受け取ります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R91a",
+    "text": "明日返す。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R91b",
+    "text": "明日返します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R92a",
+    "text": "明日返すよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R92b",
+    "text": "明日返します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R93a",
+    "text": "明日待つ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R93b",
+    "text": "明日待ちます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R94a",
+    "text": "明日待つよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R94b",
+    "text": "明日待ちます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R95a",
+    "text": "明日戻る。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R95b",
+    "text": "明日戻ります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R96a",
+    "text": "明日戻るよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R96b",
+    "text": "明日戻ります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R97a",
+    "text": "明日伝える。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R97b",
+    "text": "明日伝えます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R98a",
+    "text": "明日伝えるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R98b",
+    "text": "明日伝えます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R99a",
+    "text": "明日調べる。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R99b",
+    "text": "明日調べます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R100a",
+    "text": "明日調べるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R100b",
+    "text": "明日調べます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R101a",
+    "text": "明日答える。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R101b",
+    "text": "明日答えます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R102a",
+    "text": "明日答えるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R102b",
+    "text": "明日答えます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R103a",
+    "text": "明日進める。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R103b",
+    "text": "明日進めます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R104a",
+    "text": "明日進めるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R104b",
+    "text": "明日進めます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R105a",
+    "text": "明日届ける。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R105b",
+    "text": "明日届けます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R106a",
+    "text": "明日届けるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R106b",
+    "text": "明日届けます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R107a",
+    "text": "明日始める。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R107b",
+    "text": "明日始めます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R108a",
+    "text": "明日始めるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R108b",
+    "text": "明日始めます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R109a",
+    "text": "明日終わる。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R109b",
+    "text": "明日終わります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R110a",
+    "text": "明日終わるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R110b",
+    "text": "明日終わります。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R111a",
+    "text": "明日遅れる。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R111b",
+    "text": "明日遅れます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R112a",
+    "text": "明日遅れるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R112b",
+    "text": "明日遅れます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R113a",
+    "text": "明日決める。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R113b",
+    "text": "明日決めます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R114a",
+    "text": "明日決めるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R114b",
+    "text": "明日決めます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R115a",
+    "text": "明日知らせる。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R115b",
+    "text": "明日知らせます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R116a",
+    "text": "明日知らせるよ。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R116b",
+    "text": "明日知らせます。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R117a",
+    "text": "本日確認する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R117b",
+    "text": "本日確認します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R118a",
+    "text": "本日連絡する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R118b",
+    "text": "本日連絡します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R119a",
+    "text": "本日連絡した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R119b",
+    "text": "本日連絡しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R120a",
+    "text": "本日報告する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R120b",
+    "text": "本日報告します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R121a",
+    "text": "本日報告した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R121b",
+    "text": "本日報告しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R122a",
+    "text": "本日返信する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R122b",
+    "text": "本日返信します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R123a",
+    "text": "本日返信した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R123b",
+    "text": "本日返信しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R124a",
+    "text": "本日相談する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R124b",
+    "text": "本日相談します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R125a",
+    "text": "本日相談した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R125b",
+    "text": "本日相談しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R126a",
+    "text": "本日提出する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R126b",
+    "text": "本日提出します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R127a",
+    "text": "本日提出した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R127b",
+    "text": "本日提出しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R128a",
+    "text": "本日共有する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R128b",
+    "text": "本日共有します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R129a",
+    "text": "本日共有した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R129b",
+    "text": "本日共有しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R130a",
+    "text": "本日説明する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R130b",
+    "text": "本日説明します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R131a",
+    "text": "本日説明した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R131b",
+    "text": "本日説明しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R132a",
+    "text": "本日対応する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R132b",
+    "text": "本日対応します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R133a",
+    "text": "本日対応した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R133b",
+    "text": "本日対応しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R134a",
+    "text": "本日出席する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R134b",
+    "text": "本日出席します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R135a",
+    "text": "本日出席した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R135b",
+    "text": "本日出席しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R136a",
+    "text": "本日参加する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R136b",
+    "text": "本日参加します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R137a",
+    "text": "本日参加した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R137b",
+    "text": "本日参加しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R138a",
+    "text": "本日検討する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R138b",
+    "text": "本日検討します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R139a",
+    "text": "本日検討した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R139b",
+    "text": "本日検討しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R140a",
+    "text": "本日修正する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R140b",
+    "text": "本日修正します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R141a",
+    "text": "本日修正した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R141b",
+    "text": "本日修正しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R142a",
+    "text": "本日変更する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R142b",
+    "text": "本日変更します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R143a",
+    "text": "本日変更した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R143b",
+    "text": "本日変更しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R144a",
+    "text": "本日調整する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R144b",
+    "text": "本日調整します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R145a",
+    "text": "本日調整した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R145b",
+    "text": "本日調整しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R146a",
+    "text": "本日予約する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R146b",
+    "text": "本日予約します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R147a",
+    "text": "本日予約した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R147b",
+    "text": "本日予約しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R148a",
+    "text": "本日案内する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R148b",
+    "text": "本日案内します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R149a",
+    "text": "本日案内した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R149b",
+    "text": "本日案内しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R150a",
+    "text": "本日送付する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R150b",
+    "text": "本日送付します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R151a",
+    "text": "本日送付した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R151b",
+    "text": "本日送付しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R152a",
+    "text": "本日準備する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R152b",
+    "text": "本日準備します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R153a",
+    "text": "本日準備した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R153b",
+    "text": "本日準備しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R154a",
+    "text": "本日更新する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R154b",
+    "text": "本日更新します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R155a",
+    "text": "本日更新した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R155b",
+    "text": "本日更新しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R156a",
+    "text": "本日登録する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R156b",
+    "text": "本日登録します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R157a",
+    "text": "本日登録した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R157b",
+    "text": "本日登録しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R158a",
+    "text": "本日完了する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R158b",
+    "text": "本日完了します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R159a",
+    "text": "本日完了した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R159b",
+    "text": "本日完了しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R160a",
+    "text": "本日承認する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R160b",
+    "text": "本日承認します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R161a",
+    "text": "本日承認した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R161b",
+    "text": "本日承認しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R162a",
+    "text": "本日依頼する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R162b",
+    "text": "本日依頼します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R163a",
+    "text": "本日依頼した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R163b",
+    "text": "本日依頼しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R164a",
+    "text": "本日作成する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R164b",
+    "text": "本日作成します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R165a",
+    "text": "本日作成した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R165b",
+    "text": "本日作成しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R166a",
+    "text": "本日打ち合わせする。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R166b",
+    "text": "本日打ち合わせします。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R167a",
+    "text": "本日打ち合わせした。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R167b",
+    "text": "本日打ち合わせしました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R168a",
+    "text": "本日欠席する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R168b",
+    "text": "本日欠席します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R169a",
+    "text": "本日欠席した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R169b",
+    "text": "本日欠席しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R170a",
+    "text": "本日申請する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R170b",
+    "text": "本日申請します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R171a",
+    "text": "本日申請した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R171b",
+    "text": "本日申請しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R172a",
+    "text": "本日手配する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R172b",
+    "text": "本日手配します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R173a",
+    "text": "本日手配した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R173b",
+    "text": "本日手配しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R174a",
+    "text": "本日休憩する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R174b",
+    "text": "本日休憩します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R175a",
+    "text": "本日休憩した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R175b",
+    "text": "本日休憩しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R176a",
+    "text": "本日開始する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R176b",
+    "text": "本日開始します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R177a",
+    "text": "本日開始した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R177b",
+    "text": "本日開始しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R178a",
+    "text": "本日終了する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R178b",
+    "text": "本日終了します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R179a",
+    "text": "本日終了した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R179b",
+    "text": "本日終了しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R180a",
+    "text": "本日延期する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R180b",
+    "text": "本日延期します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R181a",
+    "text": "本日延期した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R181b",
+    "text": "本日延期しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R182a",
+    "text": "本日発送する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R182b",
+    "text": "本日発送します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R183a",
+    "text": "本日発送した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R183b",
+    "text": "本日発送しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R184a",
+    "text": "本日返答する。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R184b",
+    "text": "本日返答します。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R185a",
+    "text": "本日返答した。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R185b",
+    "text": "本日返答しました。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  },
+  {
+    "id": "R186a",
+    "text": "早く返事して。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": true
+  },
+  {
+    "id": "R186b",
+    "text": "お早めにご返信いただけますか。",
+    "recipient": "manager",
+    "mode": "snippet",
+    "expected_flag": false
+  }
+]

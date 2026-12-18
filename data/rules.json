@@ -666,5 +666,2429 @@
       "partner"
     ],
     "review": true
+  },
+  {
+    "id": "R43",
+    "pattern": "先生が拝見しました",
+    "replacement": "先生がご覧になりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the teacher should receive respect in this context.",
+    "explanation_ja": "先生を立てる場面か確認してください。"
+  },
+  {
+    "id": "R44",
+    "pattern": "弊社の社長がご覧になりました",
+    "replacement": "弊社の社長が拝見しました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R45",
+    "pattern": "お客様が拝見しました",
+    "replacement": "お客様がご覧になりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R46",
+    "pattern": "先生が申し上げました",
+    "replacement": "先生がおっしゃいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the teacher should receive respect in this context.",
+    "explanation_ja": "先生を立てる場面か確認してください。"
+  },
+  {
+    "id": "R47",
+    "pattern": "弊社の社長がおっしゃいました",
+    "replacement": "弊社の社長が申し上げました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R48",
+    "pattern": "お客様が申し上げました",
+    "replacement": "お客様がおっしゃいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R49",
+    "pattern": "私がいらっしゃいました",
+    "replacement": "私が参りました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Avoid elevating yourself. Check the direction of the action before choosing a humble or polite form.",
+    "explanation_ja": "自分の行為を高めず、行為の向かう先を確認します。"
+  },
+  {
+    "id": "R50",
+    "pattern": "先生が参りました",
+    "replacement": "先生がいらっしゃいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the teacher should receive respect in this context.",
+    "explanation_ja": "先生を立てる場面か確認してください。"
+  },
+  {
+    "id": "R51",
+    "pattern": "弊社の社長がいらっしゃいました",
+    "replacement": "弊社の社長が参りました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R52",
+    "pattern": "お客様が参りました",
+    "replacement": "お客様がいらっしゃいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R53",
+    "pattern": "先方の社長が行きました",
+    "replacement": "先方の社長がいらっしゃいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Consider honoring the other company’s president.",
+    "explanation_ja": "先方の社長の行為には尊敬語を検討します。"
+  },
+  {
+    "id": "R54",
+    "pattern": "私が召し上がりました",
+    "replacement": "私がいただきました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Avoid elevating yourself. Check the direction of the action before choosing a humble or polite form.",
+    "explanation_ja": "自分の行為を高めず、行為の向かう先を確認します。"
+  },
+  {
+    "id": "R55",
+    "pattern": "先生がいただきました",
+    "replacement": "先生が召し上がりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the teacher should receive respect in this context.",
+    "explanation_ja": "先生を立てる場面か確認してください。"
+  },
+  {
+    "id": "R56",
+    "pattern": "弊社の社長が召し上がりました",
+    "replacement": "弊社の社長がいただきました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R57",
+    "pattern": "お客様がいただきました",
+    "replacement": "お客様が召し上がりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R58",
+    "pattern": "先方の社長が飲みました",
+    "replacement": "先方の社長が召し上がりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Consider honoring the other company’s president.",
+    "explanation_ja": "先方の社長の行為には尊敬語を検討します。"
+  },
+  {
+    "id": "R59",
+    "pattern": "私がなさいました",
+    "replacement": "私がいたしました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Avoid elevating yourself. Check the direction of the action before choosing a humble or polite form.",
+    "explanation_ja": "自分の行為を高めず、行為の向かう先を確認します。"
+  },
+  {
+    "id": "R60",
+    "pattern": "先生がいたしました",
+    "replacement": "先生がなさいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the teacher should receive respect in this context.",
+    "explanation_ja": "先生を立てる場面か確認してください。"
+  },
+  {
+    "id": "R61",
+    "pattern": "先方の社長がしました",
+    "replacement": "先方の社長がなさいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Consider honoring the other company’s president.",
+    "explanation_ja": "先方の社長の行為には尊敬語を検討します。"
+  },
+  {
+    "id": "R62",
+    "pattern": "弊社の社長がなさいました",
+    "replacement": "弊社の社長がいたしました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R63",
+    "pattern": "お客様がいたしました",
+    "replacement": "お客様がなさいました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R64",
+    "pattern": "私がお会いになりました",
+    "replacement": "私がお目にかかりました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Avoid elevating yourself. Check the direction of the action before choosing a humble or polite form.",
+    "explanation_ja": "自分の行為を高めず、行為の向かう先を確認します。"
+  },
+  {
+    "id": "R65",
+    "pattern": "先生がお目にかかりました",
+    "replacement": "先生がお会いになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the teacher should receive respect in this context.",
+    "explanation_ja": "先生を立てる場面か確認してください。"
+  },
+  {
+    "id": "R66",
+    "pattern": "先方の社長が会いました",
+    "replacement": "先方の社長がお会いになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Consider honoring the other company’s president.",
+    "explanation_ja": "先方の社長の行為には尊敬語を検討します。"
+  },
+  {
+    "id": "R67",
+    "pattern": "弊社の社長がお会いになりました",
+    "replacement": "弊社の社長がお目にかかりました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R68",
+    "pattern": "お客様がお目にかかりました",
+    "replacement": "お客様がお会いになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R69",
+    "pattern": "私がお読みになりました",
+    "replacement": "私が読みました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Avoid elevating yourself. Check the direction of the action before choosing a humble or polite form.",
+    "explanation_ja": "自分の行為を高めず、行為の向かう先を確認します。"
+  },
+  {
+    "id": "R70",
+    "pattern": "先方の社長が読みました",
+    "replacement": "先方の社長がお読みになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Consider honoring the other company’s president.",
+    "explanation_ja": "先方の社長の行為には尊敬語を検討します。"
+  },
+  {
+    "id": "R71",
+    "pattern": "弊社の社長がお読みになりました",
+    "replacement": "弊社の社長が読みました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R72",
+    "pattern": "お客様が読みました",
+    "replacement": "お客様がお読みになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R73",
+    "pattern": "私がお帰りになりました",
+    "replacement": "私が帰りました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Avoid elevating yourself. Check the direction of the action before choosing a humble or polite form.",
+    "explanation_ja": "自分の行為を高めず、行為の向かう先を確認します。"
+  },
+  {
+    "id": "R74",
+    "pattern": "先方の社長が帰りました",
+    "replacement": "先方の社長がお帰りになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Consider honoring the other company’s president.",
+    "explanation_ja": "先方の社長の行為には尊敬語を検討します。"
+  },
+  {
+    "id": "R75",
+    "pattern": "弊社の社長がお帰りになりました",
+    "replacement": "弊社の社長が帰りました",
+    "category": "kenjougo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "client",
+      "partner"
+    ],
+    "explanation_en": "When addressing outsiders, avoid elevating your own president. Check the action’s destination.",
+    "explanation_ja": "社外に対して自社の社長を高めず、行為の向かう先も確認します。"
+  },
+  {
+    "id": "R76",
+    "pattern": "お客様が帰りました",
+    "replacement": "お客様がお帰りになりました",
+    "category": "sonkeigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check whether the customer is the person to honor.",
+    "explanation_ja": "お客様の行為に尊敬語を検討します。"
+  },
+  {
+    "id": "R77",
+    "pattern": "行く(?=[。！!\\n]|$)",
+    "replacement": "行きます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R78",
+    "pattern": "行くよ(?=[。！!\\n]|$)",
+    "replacement": "行きます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R79",
+    "pattern": "来る(?=[。！!\\n]|$)",
+    "replacement": "来ます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R80",
+    "pattern": "来るよ(?=[。！!\\n]|$)",
+    "replacement": "来ます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R81",
+    "pattern": "見る(?=[。！!\\n]|$)",
+    "replacement": "見ます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R82",
+    "pattern": "見るよ(?=[。！!\\n]|$)",
+    "replacement": "見ます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R83",
+    "pattern": "読む(?=[。！!\\n]|$)",
+    "replacement": "読みます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R84",
+    "pattern": "読むよ(?=[。！!\\n]|$)",
+    "replacement": "読みます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R85",
+    "pattern": "書く(?=[。！!\\n]|$)",
+    "replacement": "書きます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R86",
+    "pattern": "書くよ(?=[。！!\\n]|$)",
+    "replacement": "書きます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R87",
+    "pattern": "送る(?=[。！!\\n]|$)",
+    "replacement": "送ります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R88",
+    "pattern": "送るよ(?=[。！!\\n]|$)",
+    "replacement": "送ります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R89",
+    "pattern": "受け取る(?=[。！!\\n]|$)",
+    "replacement": "受け取ります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R90",
+    "pattern": "受け取るよ(?=[。！!\\n]|$)",
+    "replacement": "受け取ります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R91",
+    "pattern": "返す(?=[。！!\\n]|$)",
+    "replacement": "返します",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R92",
+    "pattern": "返すよ(?=[。！!\\n]|$)",
+    "replacement": "返します",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R93",
+    "pattern": "待つ(?=[。！!\\n]|$)",
+    "replacement": "待ちます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R94",
+    "pattern": "待つよ(?=[。！!\\n]|$)",
+    "replacement": "待ちます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R95",
+    "pattern": "戻る(?=[。！!\\n]|$)",
+    "replacement": "戻ります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R96",
+    "pattern": "戻るよ(?=[。！!\\n]|$)",
+    "replacement": "戻ります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R97",
+    "pattern": "伝える(?=[。！!\\n]|$)",
+    "replacement": "伝えます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R98",
+    "pattern": "伝えるよ(?=[。！!\\n]|$)",
+    "replacement": "伝えます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R99",
+    "pattern": "調べる(?=[。！!\\n]|$)",
+    "replacement": "調べます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R100",
+    "pattern": "調べるよ(?=[。！!\\n]|$)",
+    "replacement": "調べます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R101",
+    "pattern": "答える(?=[。！!\\n]|$)",
+    "replacement": "答えます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R102",
+    "pattern": "答えるよ(?=[。！!\\n]|$)",
+    "replacement": "答えます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R103",
+    "pattern": "進める(?=[。！!\\n]|$)",
+    "replacement": "進めます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R104",
+    "pattern": "進めるよ(?=[。！!\\n]|$)",
+    "replacement": "進めます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R105",
+    "pattern": "届ける(?=[。！!\\n]|$)",
+    "replacement": "届けます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R106",
+    "pattern": "届けるよ(?=[。！!\\n]|$)",
+    "replacement": "届けます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R107",
+    "pattern": "始める(?=[。！!\\n]|$)",
+    "replacement": "始めます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R108",
+    "pattern": "始めるよ(?=[。！!\\n]|$)",
+    "replacement": "始めます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R109",
+    "pattern": "終わる(?=[。！!\\n]|$)",
+    "replacement": "終わります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R110",
+    "pattern": "終わるよ(?=[。！!\\n]|$)",
+    "replacement": "終わります",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R111",
+    "pattern": "遅れる(?=[。！!\\n]|$)",
+    "replacement": "遅れます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R112",
+    "pattern": "遅れるよ(?=[。！!\\n]|$)",
+    "replacement": "遅れます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R113",
+    "pattern": "決める(?=[。！!\\n]|$)",
+    "replacement": "決めます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R114",
+    "pattern": "決めるよ(?=[。！!\\n]|$)",
+    "replacement": "決めます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R115",
+    "pattern": "知らせる(?=[。！!\\n]|$)",
+    "replacement": "知らせます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R116",
+    "pattern": "知らせるよ(?=[。！!\\n]|$)",
+    "replacement": "知らせます",
+    "category": "teineigo",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Check the plain ending. Keep quotations and headings unchanged.",
+    "explanation_ja": "普通体の文末です。引用や見出しはそのままにします。"
+  },
+  {
+    "id": "R117",
+    "pattern": "確認する(?=[。！!\\n]|$)",
+    "replacement": "確認します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R118",
+    "pattern": "連絡する(?=[。！!\\n]|$)",
+    "replacement": "連絡します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R119",
+    "pattern": "連絡した(?=[。！!\\n]|$)",
+    "replacement": "連絡しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R120",
+    "pattern": "報告する(?=[。！!\\n]|$)",
+    "replacement": "報告します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R121",
+    "pattern": "報告した(?=[。！!\\n]|$)",
+    "replacement": "報告しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R122",
+    "pattern": "返信する(?=[。！!\\n]|$)",
+    "replacement": "返信します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R123",
+    "pattern": "返信した(?=[。！!\\n]|$)",
+    "replacement": "返信しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R124",
+    "pattern": "相談する(?=[。！!\\n]|$)",
+    "replacement": "相談します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R125",
+    "pattern": "相談した(?=[。！!\\n]|$)",
+    "replacement": "相談しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R126",
+    "pattern": "提出する(?=[。！!\\n]|$)",
+    "replacement": "提出します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R127",
+    "pattern": "提出した(?=[。！!\\n]|$)",
+    "replacement": "提出しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R128",
+    "pattern": "共有する(?=[。！!\\n]|$)",
+    "replacement": "共有します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R129",
+    "pattern": "共有した(?=[。！!\\n]|$)",
+    "replacement": "共有しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R130",
+    "pattern": "説明する(?=[。！!\\n]|$)",
+    "replacement": "説明します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R131",
+    "pattern": "説明した(?=[。！!\\n]|$)",
+    "replacement": "説明しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R132",
+    "pattern": "対応する(?=[。！!\\n]|$)",
+    "replacement": "対応します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R133",
+    "pattern": "対応した(?=[。！!\\n]|$)",
+    "replacement": "対応しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R134",
+    "pattern": "出席する(?=[。！!\\n]|$)",
+    "replacement": "出席します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R135",
+    "pattern": "出席した(?=[。！!\\n]|$)",
+    "replacement": "出席しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R136",
+    "pattern": "参加する(?=[。！!\\n]|$)",
+    "replacement": "参加します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R137",
+    "pattern": "参加した(?=[。！!\\n]|$)",
+    "replacement": "参加しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R138",
+    "pattern": "検討する(?=[。！!\\n]|$)",
+    "replacement": "検討します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R139",
+    "pattern": "検討した(?=[。！!\\n]|$)",
+    "replacement": "検討しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R140",
+    "pattern": "修正する(?=[。！!\\n]|$)",
+    "replacement": "修正します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R141",
+    "pattern": "修正した(?=[。！!\\n]|$)",
+    "replacement": "修正しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R142",
+    "pattern": "変更する(?=[。！!\\n]|$)",
+    "replacement": "変更します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R143",
+    "pattern": "変更した(?=[。！!\\n]|$)",
+    "replacement": "変更しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R144",
+    "pattern": "調整する(?=[。！!\\n]|$)",
+    "replacement": "調整します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R145",
+    "pattern": "調整した(?=[。！!\\n]|$)",
+    "replacement": "調整しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R146",
+    "pattern": "予約する(?=[。！!\\n]|$)",
+    "replacement": "予約します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R147",
+    "pattern": "予約した(?=[。！!\\n]|$)",
+    "replacement": "予約しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R148",
+    "pattern": "案内する(?=[。！!\\n]|$)",
+    "replacement": "案内します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R149",
+    "pattern": "案内した(?=[。！!\\n]|$)",
+    "replacement": "案内しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R150",
+    "pattern": "送付する(?=[。！!\\n]|$)",
+    "replacement": "送付します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R151",
+    "pattern": "送付した(?=[。！!\\n]|$)",
+    "replacement": "送付しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R152",
+    "pattern": "準備する(?=[。！!\\n]|$)",
+    "replacement": "準備します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R153",
+    "pattern": "準備した(?=[。！!\\n]|$)",
+    "replacement": "準備しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R154",
+    "pattern": "更新する(?=[。！!\\n]|$)",
+    "replacement": "更新します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R155",
+    "pattern": "更新した(?=[。！!\\n]|$)",
+    "replacement": "更新しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R156",
+    "pattern": "登録する(?=[。！!\\n]|$)",
+    "replacement": "登録します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R157",
+    "pattern": "登録した(?=[。！!\\n]|$)",
+    "replacement": "登録しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R158",
+    "pattern": "完了する(?=[。！!\\n]|$)",
+    "replacement": "完了します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R159",
+    "pattern": "完了した(?=[。！!\\n]|$)",
+    "replacement": "完了しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R160",
+    "pattern": "承認する(?=[。！!\\n]|$)",
+    "replacement": "承認します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R161",
+    "pattern": "承認した(?=[。！!\\n]|$)",
+    "replacement": "承認しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R162",
+    "pattern": "依頼する(?=[。！!\\n]|$)",
+    "replacement": "依頼します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R163",
+    "pattern": "依頼した(?=[。！!\\n]|$)",
+    "replacement": "依頼しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R164",
+    "pattern": "作成する(?=[。！!\\n]|$)",
+    "replacement": "作成します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R165",
+    "pattern": "作成した(?=[。！!\\n]|$)",
+    "replacement": "作成しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R166",
+    "pattern": "打ち合わせする(?=[。！!\\n]|$)",
+    "replacement": "打ち合わせします",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R167",
+    "pattern": "打ち合わせした(?=[。！!\\n]|$)",
+    "replacement": "打ち合わせしました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R168",
+    "pattern": "欠席する(?=[。！!\\n]|$)",
+    "replacement": "欠席します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R169",
+    "pattern": "欠席した(?=[。！!\\n]|$)",
+    "replacement": "欠席しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R170",
+    "pattern": "申請する(?=[。！!\\n]|$)",
+    "replacement": "申請します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R171",
+    "pattern": "申請した(?=[。！!\\n]|$)",
+    "replacement": "申請しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R172",
+    "pattern": "手配する(?=[。！!\\n]|$)",
+    "replacement": "手配します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R173",
+    "pattern": "手配した(?=[。！!\\n]|$)",
+    "replacement": "手配しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R174",
+    "pattern": "休憩する(?=[。！!\\n]|$)",
+    "replacement": "休憩します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R175",
+    "pattern": "休憩した(?=[。！!\\n]|$)",
+    "replacement": "休憩しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R176",
+    "pattern": "開始する(?=[。！!\\n]|$)",
+    "replacement": "開始します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R177",
+    "pattern": "開始した(?=[。！!\\n]|$)",
+    "replacement": "開始しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R178",
+    "pattern": "終了する(?=[。！!\\n]|$)",
+    "replacement": "終了します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R179",
+    "pattern": "終了した(?=[。！!\\n]|$)",
+    "replacement": "終了しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R180",
+    "pattern": "延期する(?=[。！!\\n]|$)",
+    "replacement": "延期します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R181",
+    "pattern": "延期した(?=[。！!\\n]|$)",
+    "replacement": "延期しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R182",
+    "pattern": "発送する(?=[。！!\\n]|$)",
+    "replacement": "発送します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R183",
+    "pattern": "発送した(?=[。！!\\n]|$)",
+    "replacement": "発送しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R184",
+    "pattern": "返答する(?=[。！!\\n]|$)",
+    "replacement": "返答します",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R185",
+    "pattern": "返答した(?=[。！!\\n]|$)",
+    "replacement": "返答しました",
+    "category": "teineigo",
+    "points": 7,
+    "review": false,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Use a polite sentence ending in business correspondence.",
+    "explanation_ja": "業務連絡では丁寧な文末にします。"
+  },
+  {
+    "id": "R186",
+    "pattern": "早く返事して(?=。|$)",
+    "replacement": "お早めにご返信いただけますか",
+    "category": "casual",
+    "points": 7,
+    "review": true,
+    "recipients": [
+      "manager",
+      "client",
+      "colleague",
+      "subordinate",
+      "partner"
+    ],
+    "explanation_en": "Soften an abrupt request.",
+    "explanation_ja": "依頼を柔らかくします。"
   }
 ]

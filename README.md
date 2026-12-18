@@ -1,117 +1,59 @@
-# Keigo & Business Japanese Checker
+# 礼 ReiSense
 
-A local, rule-based web application for reviewing Japanese business messages according to the recipient and identifying potentially inappropriate politeness, honorifics and email conventions.
+**Recipient-aware business Japanese checker · 2.0 preview**
 
-**Python · Flask · HTML5 · CSS3 · JavaScript · JSON**
+Write a message, select the recipient and review the highlighted suggestions. ReiSense runs on your computer with Python, Flask and JSON. No account, database, model or paid service is needed.
 
-## Why this project?
+## Quick start on Windows
 
-Japanese business communication requires more than grammatically correct sentences. The relationship between speaker, subject and recipient can change which expressions are appropriate. This project makes common, supported problems visible and explains suggested alternatives in English or Japanese.
-
-## Features
-
-- 42 pattern rules plus mixed-register and email-structure checks.
-- Five recipient profiles: manager, client, colleague, subordinate, external business partner.
-- Casual phrasing, teineigo, sonkeigo, kenjougo, double honorifics, greeting and closing review.
-- Bilingual interface and explanations; original-text highlighting, score and correction preview.
-- Context-dependent findings are marked for manual review instead of being automatically rewritten.
-- Six built-in examples, full-email and excerpt modes, copyable revisions.
-- Message-level detection benchmark, with accuracy, precision, recall and individual outcomes.
-- No database, API key, cloud service, AI model, or email storage required. Runs locally.
-
-## Run locally (Windows PowerShell)
-
-Requires Python 3.10+ and Git (for publishing). An internet connection is needed once to install Flask from PyPI.
+Extract the folder and open PowerShell inside it. Python 3.10 or later is required.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest discover -s tests
 .\.venv\Scripts\python.exe app.py
 ```
 
-Open **http://127.0.0.1:5000**. Stop the server with Ctrl+C. These commands do not require changing PowerShell's script execution policy.
+Open http://127.0.0.1:5000. Stop the server with Ctrl+C. If your existing environment already has Flask, use its Python executable directly. On Linux or macOS use python3 and .venv/bin/python.
 
-macOS / Linux: use `python3 -m venv .venv` and `.venv/bin/python` in place of the Windows virtual-environment executable.
+## Try it
 
-## Demonstration
+Choose Client apology. The checker automatically reviews the message after a 450 ms pause. Expand the cue count for points and email checks. Change the relationship to First contact and inspect the greeting suggestion. Accept one change, undo it, then ignore one and compare the revision. Ignoring hides a suggestion for the current review and leaves the source score unchanged. Review-only suggestions require a decision. Missing sections must be added manually.
 
-1. Choose **Manager update** from the samples. Analyze the message.
-2. Compare the highlights, score, findings, and revised text. A subject-dependent honorific suggestion is not automatically applied.
-3. Set mode to **Sentence / excerpt**, type `了解です。`, and compare Manager vs Colleague. The manager profile recommends a more formal acknowledgment; the colleague profile does not flag it.
-4. Load **Double honorifics** and run analysis; switch the interface to Japanese.
-5. Run the benchmark and expand its case table. Discuss both misses and false flags.
+| Workspace | What to try |
+|---|---|
+| Dashboard | Read the current session’s check count and latest score |
+| Checker | Compare 了解です。 for a manager and colleague in excerpt mode |
+| Templates | Choose one of ten drafts, customize fields and transfer to the editor |
+| Learn Keigo | Review ten verbs with kana readings, past forms, examples and a quiz |
+| Rule library | Search 186 patterns by expression or ID |
+| Evaluation | Compare the three synthetic datasets and inspect matched rule IDs |
 
-## Application Screenshots
-
-### Recipient-Aware Keigo Analysis
-
-The checker identifies inappropriate expressions, highlights
-detected issues, and provides context-aware corrections
-with English explanations.
-
-![Keigo Analysis](docs/screenshots/analysis.png)
-
-### Detection Evaluation
-
-The detection engine achieved 90.9% message-level accuracy
-across 44 synthetic benchmark cases.
-
-![Detection Evaluation](docs/screenshots/evaluation.png)
+The UI supports English and Japanese. The English glosses in the verb cards remain visible for learners. The editor sends text to the local Flask process. Undo history is in browser memory only. There is no automatic email sending or persistent message history.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    A[Browser / HTML CSS JS] -->|JSON request| B[Flask API]
-    B --> C[Python rule engine]
-    D[JSON profiles and rules] --> C
-    C --> E[Match spans and deduplicate]
-    E --> F[Advisories, score, suggested revision]
-    F --> B
-    B -->|JSON response| A
-    G[Synthetic benchmark JSON] --> H[Evaluation module]
-    H --> C
-    H --> B
+    UI[Browser editor] --> API[Flask]
+    API --> E[Python matching and scoring]
+    R[JSON rules and profiles] --> E
+    E --> UI
+    B[Evaluation cases] --> E
+    T[Template and lesson data] --> UI
 ```
 
-| File | Responsibility |
-| --- | --- |
-| `app.py` | Web routes, JSON endpoints and request validation |
-| `keigo/engine.py` | Profile-aware matching, span overlap handling, email and register checks, score and correction |
-| `keigo/evaluation.py` | Message-level benchmark metrics |
-| `data/rules.json` | Editable pattern dictionary, replacements, explanations and penalties |
-| `data/profiles.json` | Recipient labels and context descriptions |
-| `data/samples.json` | Six demo messages |
-| `data/benchmark.json` | 44 synthetic labeled cases |
-| `templates/index.html` | Web interface structure |
-| `static/style.css` / `static/app.js` | Responsive styling, localization, API calls and safe result rendering |
-| `tests/` | Engine and Flask endpoint tests |
-| `docs/` | Rule references, methodology, verification and publishing steps |
+## Evaluation
 
-## Tests and benchmark
+| Dataset | Correct | Accuracy | Interpretation |
+|---|---:|---:|---|
+| Original examples | 43/44 | 97.7% | Known examples used during development |
+| Challenge | 11/16 | 68.8% | Additional hand-written examples including unsupported language |
+| Generated pairs | 288/288 | 100% | Regression checks generated from the new rules |
 
-```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-```
+These measure whether any issue or advisory is present, not correction quality. No dataset has independent expert validation. The challenge set includes four misses and one false flag. See [methodology](docs/RULES.md) and [verification](docs/VERIFICATION.md).
 
-The included engine tests ran successfully during packaging: **16 passed**. The five Flask endpoint tests were skipped in the packaging environment because Flask could not be installed there. Run the full suite after installing the dependency; browser checks also remain to be performed locally.
+## Updating a repository
 
-Bundled synthetic message-level evaluation (44 cases):
-
-| Metric | Result |
-| --- | ---: |
-| Accuracy | 90.9% |
-| Precision | 95.0% |
-| Recall | 86.4% |
-| Correctly detected flawed messages | 19 |
-| Correctly cleared valid messages | 21 |
-| Missed flawed messages | 3 |
-| False flags | 1 |
-
-These are reproducible results on a small, developer-authored demonstration set, not independent validation on real business email. Expected labels assume ordinary business contexts. The dataset and rules were authored together, and results must not be generalized to real-world accuracy.
-
-## Limitations and responsible use
-
-The checker uses regular expressions, not morphological or semantic analysis. It cannot reliably infer omitted subjects, relationships, quotation boundaries, conjugations beyond its patterns, or company-specific etiquette. A score of 100 only means no supported flags were found. Review-only suggestions are not applied automatically. Conventional greeting checks are heuristics and do not imply every email needs a greeting or closing. Review every revision before sending.
-
-See [rule methodology and sources](docs/RULES.md), [verification checklist](docs/VERIFICATION.md), and [GitHub publishing steps](docs/GITHUB.md).
+See [the one-commit workflow](docs/GITHUB.md). This package is a development candidate. Review local differences before merging.
